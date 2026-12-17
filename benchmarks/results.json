@@ -1,0 +1,39 @@
+{
+  "measuredAt": "2026-12-17T17:25:14.896Z",
+  "config": {
+    "totalRequests": 1000,
+    "concurrency": 25,
+    "injectedPrimaryFaultRatePct": 20,
+    "primaryBaseLatencyMs": 55,
+    "secondaryBaseLatencyMs": 35
+  },
+  "outcomes": {
+    "totalElapsedMs": 1996,
+    "throughputRps": 501,
+    "httpErrors": 0,
+    "upstreamCalls": 413,
+    "exactCacheHits": 435,
+    "semanticCacheHits": 135,
+    "inflightCoalescedHits": 17,
+    "combinedCacheAndCoalesceRatePct": 58.7,
+    "fallbacksRecovered": 14,
+    "actualCostUsd": 0.4244,
+    "savedCostUsd": 0.6008,
+    "costReductionPct": 58.6
+  },
+  "latencyMs": {
+    "overall": {
+      "p50": 17.56,
+      "p95": 163.51,
+      "p99": 207.73
+    },
+    "cachedOrCoalesced": {
+      "p50": 5.64,
+      "p95": 25.67
+    },
+    "uncachedMiss": {
+      "p50": 81.55,
+      "p95": 188.8
+    }
+  }
+}
